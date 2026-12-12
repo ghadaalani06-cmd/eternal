@@ -23,3 +23,12 @@ Contact details currently shown on the site:
 - F05, 1st Floor, Shorooq Community Centre, Mirdif, Dubai, UAE
 - 054 383 7625
 - transform@eternalwellness.yoga
+
+## Install as an app
+
+The site includes a web app manifest, a custom app icon and a service worker for basic offline access. Once the site is published over HTTPS, visitors can install it:
+
+- **Android / Chrome:** open the site and tap **＋ Install app** (or use the browser's Install app option).
+- **iPhone / iPad:** open the site in Safari, tap **Share**, then **Add to Home Screen**. The site's Install app button displays these instructions on iOS.
+
+The install option is available only after the website is served from a secure HTTPS address (GitHub Pages provides HTTPS).
