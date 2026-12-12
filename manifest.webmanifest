@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Eternal Wellness",
+  "short_name": "Eternal",
+  "description": "Your wellness journey starts here. Yoga, Pilates and holistic wellness in Mirdif, Dubai.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f0e8",
+  "theme_color": "#26372e",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
